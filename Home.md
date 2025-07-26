@@ -10,7 +10,7 @@
 | ------ | ----- | ------ | ----- | 
 | <img width="234" height="234" alt="Image" src="https://github.com/user-attachments/assets/48d8c0f5-3e7d-4137-8f48-55835fdac18c" /> | <img width="234" height="234" alt="Image" src="https://github.com/user-attachments/assets/4a5f274d-4636-4957-826d-54d66552a9e1" /> | <img width="234" height="234" alt="Image" src="https://github.com/user-attachments/assets/c8ba88bc-f55c-4e52-a3c2-070a1c5c0381" /> | <img width="234" height="234" alt="Image" src="https://github.com/user-attachments/assets/9600a4f8-d752-4cc9-875a-ad0c76c48882" /> |
 | <div align="center">ESFJ</div> | <div align="center">INFP</div> | <div align="center">ISTP</div> | <div align="center">ENTJ<div> | 
-| <div align="center">스크럼 마스터</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | 
+| <div align="center">개발자</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | <div align="center">개발자</div> | 
 
 ## 🎯 프로젝트 목표
 - **API** 를 활용한 검색 기능 구현
