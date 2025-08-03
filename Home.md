@@ -125,7 +125,7 @@
 </details>
 
 ## 🔗 주요 링크
-- **배포사이트**: [배포 사이트]()
+- **배포사이트**: [배포 사이트](https://hot-6.vercel.app/)
 - **GitHub Repository**: [깃허브 레포](https://github.com/FRONTENDBOOTCAMP-14th/HOT6)
 - **Notion 문서**: [팀 노션 페이지](https://www.notion.so/23273873401a805eab47ff72db69b5b7?source=copy_link)
 - **피그마 시안**: [Hotbooks 시안](https://www.figma.com/design/jCqf0j00AX1X4N84sP6PU1/Untitled?node-id=50-197&p=f&t=lZu4z89W1ijjb74F-0)
