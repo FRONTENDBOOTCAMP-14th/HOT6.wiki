@@ -36,10 +36,20 @@
 ```
 🔥 **HOT6**
 ├── 📁 .github
+├── 📁 .vercel
 ├── 📁 .vscode
-├── 🌐 public
+├── 📁 .api
+│   └── search.js
+├── 📁 dist
+│   ├── 📁 assets
 │   ├── 📁 favicon
 │   ├── 📁 logos
+│   ├── 📁 src
+│   └── index.html
+├── 📁 node_modules
+├── 🌐 public
+│   ├── 📁 favicon
+│   └── 📁 logos
 ├── 📁 src
 │   ├── 📁 assets
 │   │   ├── 📁 images
@@ -67,6 +77,9 @@
 │   │   ├── 📁 navigation-bar
 │   │   ├── 📁 profile-card
 │   │   └── 📁 searchbar
+│   ├── 📁 modules
+│   │   ├── dompurify.js
+│   │   └── gsap.js
 │   ├── 📁 pages
 │   │   ├── 📁 about
 │   │   ├── 📁 author
@@ -74,9 +87,29 @@
 │   │   ├── 📁 home
 │   │   ├── 📁 landing
 │   │   └── 📁 main-page
+│   ├── 📁 scripts
+│   │   ├── author.js
+│   │   ├── clear-button.js
+│   │   ├── go-to-top.js
+│   │   ├── home.js
+│   │   ├── main-page.js
+│   │   ├── move-search-bar.js
+│   │   ├── navigation-favorite-count.js
+│   │   ├── redirection.js
+│   │   └── render-favorite.js
 │   ├── 📁 utils
+│   │   ├── add-color-to-card-fav.js
+│   │   ├── add-color-to-modal-fav.js
+│   │   ├── create-card.js
+│   │   ├── get-favorite-book-from-card.js
+│   │   ├── get-favorite-book-from-modal.js
+│   │   ├── is-overflow.js
+│   │   ├── modal.js
+│   │   ├── search-book.js
+│   ├── main.js
 │   ├── main.css
 ├── .editorconfig
+├── .env
 ├── .gitattributes
 ├── .gitignore
 ├── .npmrc
@@ -87,7 +120,7 @@
 ├── pnpm-lock.yami
 ├── pnpm-workspace.yami
 ├── README.md   
-└── vite.config.js             
+└── vite.config.js                 
 ```
 </details>
 
